@@ -1,0 +1,365 @@
+.calendar {
+  margin-top: 20px;
+  margin-bottom: 60px;
+
+  .selected-month {
+    background-color: $color-light-grey;
+    border: 1px solid $color-middle-grey;
+    color: $color-dark-grey;
+    padding: 5px 15px;
+    font-size: 22px;
+    font-weight: 600;
+    display: block;
+    text-transform: uppercase;
+    width: 100%;
+    margin-top: 10px;
+
+    &:focus {
+      outline-color: transparent;
+    }
+  }
+
+  article {
+    margin-top: 10px;
+    background-color: $color-white;
+    border: 1px solid $color-middle-grey;
+    color: $color-dark-grey;
+    padding: 30px 25px;
+    font-size: 16px;
+
+    h2 {
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .room-info {
+      margin: 15px 0;
+
+      p {
+        margin: 0;
+      }
+      a {
+        color: $color-red;
+      }
+    }
+  }
+
+  .days {
+    overflow: hidden;
+    position: relative;
+    padding: 0 25px;
+
+    .owl-item {
+      float: left;
+    }
+    .owl-nav, .owl-dots {
+      display: none;
+    }
+    .days-carousel-prev, .days-carousel-next {
+      position: absolute;
+      top: 15px;
+      cursor: pointer;
+      border-bottom: 2px solid #ed3237;
+      line-height: 1;
+      height: calc(100% - 10px);
+      width: 25px;
+
+      &:hover {
+        color: $color-red;
+      }
+      .fa-laz svg {
+        width: 18px;
+      }
+    }
+    .days-carousel-prev {
+      left: 0;
+    }
+    .days-carousel-next {
+      right: 0;
+      text-align: right;
+    }
+    .owl-stage-outer {
+      overflow: hidden;
+      padding-bottom: 10px;
+    }
+    .day {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 300;
+      cursor: pointer;
+      border-bottom: 2px solid $color-red;
+      line-height: 1;
+
+      div {
+        margin: 0 7px;
+        padding: 20px 0;
+
+        span {
+          display: block;
+          margin-bottom: 15px;
+          font-size: 36px;
+          font-weight: 700;
+        }
+      }
+      &.selected-day, &:hover {
+        border-bottom: 0;
+
+        div {
+          //background-color: $color-red;
+          position: relative;
+
+          &:after {
+            width: 0;
+            height: 0;
+            border-left: 25px solid transparent;
+            border-right: 25px solid transparent;
+            //border-top: 20px solid $color-red;
+            content: " ";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-right: -50%;
+            transform: translate(-50%, -50%);
+          }
+        }
+      }
+      &.selected-day {
+        color: $color-white;
+
+        div {
+          background-color: $color-red;
+
+          &:after {
+            border-top: 20px solid $color-red;
+          }
+        }
+      }
+      &:hover {
+        div {
+          background-color: $color-middle-grey;
+
+          &:after {
+            border-top: 20px solid $color-middle-grey;
+          }
+        }
+      }
+    }
+    .day-next-month {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 300;
+      cursor: pointer;
+      border-bottom: 2px solid #ed3237;
+      line-height: 1;
+
+      div {
+        margin: 0 7px;
+        padding: 22px 0 23px 0;
+      }
+      svg {
+        width: 40px;
+      }
+      &:hover {
+        border-bottom: 0;
+
+        div {
+          background-color: $color-middle-grey;
+        }
+      }
+    }
+  }
+  .day-info {
+    margin: 35px 0;
+
+    h3 {
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 40px;
+    }
+    ul {
+      margin: 0;
+      padding: 0;
+    }
+    li {
+      display: inline-block;
+      font-size: 14px;
+      list-style: none;
+      margin-right: 25px;
+      padding-top: 10px;
+      line-height: 18px;
+      color: #363435;
+      font-weight: 600;
+
+      span {
+        display: inline-block;
+        width: 30px;
+        height: 20px;
+        border-radius: 5px;
+        margin-right: 5px;
+        position: relative;
+        top: 5px;
+      }
+      &:nth-child(1) p:nth-child(1) span {
+        background-color: $color-light-grey;
+        border: 1px solid $color-middle-grey;
+      }
+      &:nth-child(1) p:nth-child(2) span {
+        background-color: $color-dark-grey;
+        border: 1px solid $color-dark-grey;
+      }
+      &:nth-child(2) p:nth-child(1) span {
+        background-color: $color-green;
+        border: 1px solid $color-green;
+      }
+      &:nth-child(2) p:nth-child(2) span {
+        background-image: repeating-linear-gradient(-45deg,
+                transparent,
+                transparent 5px,
+                $color-green 5px,
+                $color-green 10px);
+        border: 1px solid $color-green;
+      }
+      &:last-child {
+        font-size: 14px;
+        margin-right: 0;
+        font-weight: 400;
+
+        p {
+          margin-bottom: 5px;
+        }
+      }
+    }
+  }
+
+  .calendar-times {
+    margin: 0 -5px;
+
+    .calendar-time {
+      width: 9.09%;
+      font-size: 14px;
+      text-align: center;
+      float: left;
+      line-height: 1;
+      text-transform: uppercase;
+
+      div {
+        margin: 0 5px 20px 5px;
+        padding: 15px 0 10px 0;
+      }
+      &.free-time div {
+        background-color: $color-light-grey;
+        border: 1px solid $color-middle-grey;
+        cursor: pointer;
+
+        &:hover {
+          background-color: $color-middle-grey;
+          border: 1px solid $color-middle-grey;
+        }
+      }
+      &.busy-time div {
+        background-color: $color-dark-grey;
+        border: 1px solid $color-dark-grey;
+        color: $color-white;
+      }
+      &.selected-time div {
+        background-color: $color-green;
+        border: 1px solid $color-green;
+        cursor: pointer;
+
+        &:hover {
+          background-color: $color-green;
+          border: 1px solid $color-green;
+        }
+      }
+      &.plus-time div {
+        background-image: repeating-linear-gradient(-45deg, transparent, transparent 5px, $color-green 5px, $color-green 10px);
+        border: 1px solid $color-green;
+      }
+      &.plus-time2 div {
+        background-color: $color-dark-grey;
+        border: 1px solid $color-dark-grey;
+        color: $color-white;
+      }
+
+      span {
+        display: block;
+        margin-bottom: 15px;
+        font-size: 26px;
+      }
+    }
+  }
+
+  .reservation-price {
+    margin-top: 25px;
+    text-align: center;
+    line-height: 1;
+
+    > div {
+      display: inline-block;
+      text-align: left;
+      vertical-align: top;
+
+      &.reservation-price-info {
+        width: 270px;
+      }
+    }
+    .price {
+      margin-bottom: 15px;
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+
+      span {
+        color: $color-red;
+      }
+    }
+    .time {
+      font-size: 18px;
+      font-weight: 700;
+
+      span {
+        font-weight: 400;
+      }
+    }
+    .time-mini {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+    .btn {
+      margin-left: 30px;
+      background-color: $color-red;
+      color: $color-white;
+      padding: 13px 80px;
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-radius: 0;
+
+      &:hover {
+        background-color: $color-dark-grey;
+      }
+      &.disabled {
+        background-color: $color-middle-grey;
+        cursor: initial;
+      }
+    }
+    .error {
+      position: absolute;
+      color: #721c24;
+      margin-top: 5px;
+
+      p {
+        display: inline;
+        margin: 0;
+      }
+      a {
+        color: #721c24;
+        text-decoration: underline;
+
+        &:hover {
+          text-decoration: none;
+        }
+      }
+    }
+  }
+}

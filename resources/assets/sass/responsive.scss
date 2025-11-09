@@ -1,0 +1,583 @@
+.container {
+  max-width: 93%;
+}
+
+@media (max-width: 1850px) {
+  .calendar .day-info ul {
+    margin-top: -10px;
+  }
+  .calendar .day-info li:not(:last-child) p {
+    display: inline-block;
+    margin-right: 10px;
+  }
+  .calendar .day-info li:not(:last-child) {
+    margin-right: 10px;
+  }
+  .calendar .day-info li:last-child {
+    display: block;
+  }
+}
+
+@media (max-width: 1500px) {
+  .calendar .calendar-times .calendar-time {
+    width: 12.50%;
+  }
+  .page-menu .nav-item {
+    .nav-link {
+      font-size: 16px;
+    }
+
+    &:first-child svg {
+      height: 40px;
+      top: -5px;
+    }
+  }
+  .page .form-control {
+    width: 300px;
+  }
+}
+
+@media (max-width: 1300px) {
+  nav ul li {
+    margin: 5px;
+
+    a {
+      padding: 5px;
+    }
+  }
+  footer > div > div {
+    width: 100%;
+    text-align: center;
+
+    &:nth-child(2) {
+      margin-top: 20px;
+    }
+  }
+}
+
+@media (max-width: 1700px) and (min-width: 768px) {
+  .navbar-expand-md .navbar-collapse {
+    display: block !important;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1200px) {
+  .calendar .calendar-times .calendar-time {
+    width: 16.66%;
+  }
+  .page-menu .nav-item {
+    width: 50%;
+
+    .nav-link {
+      font-size: 16px;
+
+      svg, img {
+        height: 25px;
+      }
+    }
+
+    &:nth-child(2) {
+      .nav-link {
+        padding: 20px 0 14px 0;
+
+        svg {
+          height: 32px;
+        }
+      }
+    }
+  }
+  .page .form-control {
+    width: 200px;
+  }
+  .page-affiliate .btn {
+    font-size: 20px;
+  }
+  .page-affiliate ul li > div .btn {
+    margin: 0 0 5px 0 !important;
+    display: inline-block;
+  }
+}
+
+@media (max-width: 1100px) {
+  .calendar .reservation-price > div.reservation-price-info {
+    width: 100%;
+    text-align: center;
+  }
+  .calendar .reservation-price .btn {
+    margin: 10px 0 0 0;
+  }
+  .calendar .reservation-price .error {
+    position: relative;
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 1000px) {
+  .reservation-popup .modal-dialog {
+    max-width: none;
+    margin: 0;
+  }
+  .reservation-popup .popup {
+    border-radius: 0;
+  }
+  .invoice-notice {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  nav {
+    font-size: 14px;
+
+    ul li {
+      margin: 5px;
+    }
+    ul:last-child li > div > div {
+      top: 31px;
+    }
+  }
+  .calendar .calendar-times .calendar-time {
+    width: 25%;
+  }
+  header .slug {
+    margin-left: 0;
+  }
+  .popup form .invoice-checkbox {
+    float: none;
+    width: 100%;
+  }
+  .popup .popup-col-info {
+    padding-bottom: 100px;
+  }
+  .page-menu .nav-item .nav-link {
+    text-align: center;
+
+    svg, img {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+  .page-menu .nav-item:nth-child(2) {
+    svg {
+      height: 30px;
+    }
+  }
+  .page-affiliate .affiliate-row > div{
+    &:first-child, &:nth-child(2) {
+      border-left: 0;
+      border-bottom: 2px solid $color-red;
+      padding-bottom: 2.5rem;
+    }
+  }
+  .customer-reservations {
+    tr {
+      border-bottom: 1px solid $color-table-border;
+      padding: 10px 0;
+      display: block;
+
+      &:nth-child(2) {
+        td {
+          border-top: none;
+        }
+      }
+      &:last-child {
+        td {
+          border-bottom: none;
+        }
+      }
+    }
+    th {
+      display: none;
+    }
+    td {
+      display: block;
+      border: 0;
+      padding: 0;
+      text-align: left !important;
+    }
+    br {
+      display: none;
+    }
+    .btn {
+      margin-right: 5px !important;
+      padding: 5px 10px !important;
+      font-size: 14px !important;
+      height: auto;
+      margin-bottom: 0 !important;
+    }
+  }
+}
+
+@media (max-width: 992px) and (min-width: 768px) {
+  .page-customer {
+    label {
+      width: 90px;
+
+      &.label-password {
+        width: 140px;
+      }
+    }
+
+    .form-control {
+      margin-left: 0;
+      width: 140px;
+      word-break: break-all;
+      line-height: 1;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .page-customer .btn {
+    padding: 15px;
+  }
+  .page-blog {
+    .vertical-center {
+      position: relative;
+    }
+  }
+  .page-inner .logo img {
+    margin-left: 0;
+  }
+  .popup .popup-col-info {
+    padding-bottom: 0;
+  }
+  header .cities div {
+    font-size: 18px;
+  }
+  header .rooms div a {
+    font-size: 16px;
+  }
+  header {
+    .btn {
+      margin: 0;
+    }
+  }
+  .calendar {
+    margin-bottom: 0;
+  }
+  .reservation-price {
+    margin-bottom: 20px;
+  }
+  .calendar article {
+    margin: 0 0 20px 0;
+    width: 100%;
+  }
+  .calendar > div, .popup > div {
+    padding: 0;
+  }
+  .popup h4 {
+    margin-top: 20px;
+  }
+  #customerMenu .info {
+    margin: 20px 0 0 0;
+  }
+  .popup .box, .popup .box:nth-child(3) {
+    padding: 5px 0;
+    margin: 0 0 5px 0;
+  }
+  nav ul {
+    display: block;
+    padding: 0;
+    font-size: 18px;
+
+    li {
+      display: block;
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    &:nth-child(2) {
+      li {
+        margin: 0;
+
+        a {
+          padding: 0;
+        }
+      }
+    }
+    &:last-child {
+      li {
+        position: relative;
+
+        > div {
+          position: unset;
+
+          > div {
+            right: calc(-3.5% - 2px);
+            width: 100vw;
+            border-left: none;
+            border-right: none;
+            text-align: center;
+            padding-left: 0;
+          }
+        }
+      }
+    }
+  }
+  .popup form .btn-box {
+    position: unset;
+
+    .btn {
+      width: 100%;
+    }
+  }
+  .gift-popup {
+    .btn-box {
+      margin-top: 10px;
+    }
+  }
+  .calendar .calendar-times .calendar-time.free-time div:hover {
+    background-color: $color-light-grey;
+    border: 1px solid $color-middle-grey;
+  }
+  .calendar .calendar-times .calendar-time.selected-time div:hover {
+    background-color: $color-green;
+    border: 1px solid $color-green;
+  }
+  .calendar .reservation-price {
+    .btn, .error {
+      position: fixed;
+      opacity: 1;
+      left: 50%;
+      -webkit-transform: translate(-50%, 0);
+      transform: translate(-50%, 0);
+    }
+
+    .btn {
+      bottom: 0;
+    }
+
+    .error {
+      bottom: 60px;
+      background: $color-white;
+      margin: 0;
+      padding: 10px;
+      width: 100%;
+    }
+  }
+  .popup form .images-list div {
+    width: calc(50% - 15px);
+    margin: 0;
+
+    img {
+      width: 100%;
+    }
+  }
+  #customerMenu {
+    margin-top: 20px;
+
+    .box {
+      padding: 10px 0;
+    }
+  }
+  .page-menu .nav-item {
+    width: 100%;
+
+    .nav-link {
+      svg, img {
+        display: inline-block;
+      }
+      img {
+        margin-right: 5px;
+      }
+    }
+  }
+  .row-parts > div:first-child {
+    margin-bottom: 20px;
+  }
+  .page-affiliate .affiliate-row > div {
+    border: 0;
+  }
+  .page-customer label {
+    width: 100%;
+    margin: 0 0 5px 0;
+    text-align: center;
+  }
+  .page .form-control {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 767px) and (min-width: 576px) {
+  .recipients-send {
+    > div:last-child {
+      > div:first-child {
+        margin-top: 45px;
+
+        label {
+          margin-bottom: 0 !important;
+        }
+      }
+    }
+  }
+  .recipients-btn {
+    .btn {
+      font-size: 18px !important;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .calendar .calendar-times .calendar-time {
+    width: 33.33%;
+  }
+  .popup form .btn {
+    font-size: 18px;
+    max-width: 100%;
+  }
+  .popup form .btn-discount {
+    font-size: 14px;
+  }
+  #rulesModal .popup {
+    h4 {
+      margin-top: 30px;
+    }
+
+    .close {
+      margin-top: -45px;
+    }
+  }
+  footer > div img {
+    margin-left: 10px;
+  }
+  .logo {
+    padding: 0;
+
+    img {
+      max-width: 100%;
+    }
+  }
+  header .slug {
+    font-size: 26px;
+    padding: 0;
+    line-height: 1;
+    margin-top: 10px;
+  }
+  .page {
+    .form-control {
+      width: 100%;
+      margin: 0;
+    }
+
+    .btn-big {
+      width: 100%;
+      padding: 15px 0;
+    }
+  }
+  .popup {
+    h4 {
+      font-size: 26px;
+    }
+
+    .close svg {
+      width: 20px;
+      height: 30px;
+    }
+  }
+  #customerMenu .box {
+    font-size: 20px;
+
+    svg {
+      width: 35px;
+    }
+
+    span {
+      max-width: 150px;
+    }
+
+    &:nth-child(5) {
+      padding-bottom: 0;
+    }
+
+    &:nth-child(3) {
+      p {
+        margin-left: -30px;
+      }
+    }
+
+    &:nth-child(1) {
+      p {
+        margin-left: -10px;
+      }
+    }
+  }
+  .page-duk .duk {
+    padding-left: 0;
+
+    svg {
+      position: unset;
+      margin-right: 10px;
+    }
+
+    h3 {
+      font-size: 20px;
+      display: inline;
+
+      &:after {
+        content: " ";
+        margin-bottom: 20px;
+        display: block;
+      }
+    }
+  }
+  .page h2 {
+    font-size: 16px;
+  }
+  .page-customer .btn {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+  }
+  .row-parts .col:first-child {
+    .btn {
+      margin: 0;
+    }
+  }
+  #customerReservationInvitations .recipients-data {
+    width: 150px;
+  }
+  .page-profile {
+    hr {
+      margin-top: 15px;
+    }
+    .btn {
+      margin-top: 30px;
+    }
+  }
+  .page {
+    margin-bottom: 50px;
+  }
+  .page-affiliate {
+    .btn {
+      margin: 20px 0 0 0 !important;
+    }
+  }
+  .recipients-btn {
+    .btn {
+      width: 100% !important;
+      margin: 0 0 10px 0 !important;
+    }
+  }
+  .customer-reservations .btn:last-child {
+    margin-left: 0 !important;
+    margin-right: 10px !important;
+    margin-top: 5px !important;
+  }
+}
+
+
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  nav ul:last-child li {
+    height: 27px;
+  }
+  .days {
+    height: 120px;
+  }
+  .payments {
+    height: 160px;
+    width: 100%;
+    margin-bottom: 30px !important;
+  }
+}

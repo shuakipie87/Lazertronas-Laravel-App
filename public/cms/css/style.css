@@ -1,0 +1,194 @@
+.navbar-nav li a.btn-info {
+    color: #fff;
+}
+.navbar-nav li {
+    margin: 0 5px;
+}
+.del-form  {
+    display: inline-block;
+}
+.del-form .btn-danger {
+    padding: 6px 14px;
+}
+.btn-blank {
+    background-color: #F0F0F0;
+    color: #ddd;
+    cursor: default;
+}
+.radio {
+    width: auto;
+    height: auto;
+    display: inline;
+}
+label small {
+    color: #ccc;
+}
+#product-images p {
+    display: inline-block;
+    margin-right:20px;
+    padding: 5px;
+}
+#product-images img {
+    height: 100px;
+}
+#product-images .move {
+    cursor: move;
+    background-color: #efefef;
+}
+.move {
+    cursor: move;
+}
+span.multi {
+    width: 150%;
+    display: block;
+}
+@media (max-width: 1000px) {
+    span.multi {
+        width: 100%;
+    }
+}
+.feature {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #F8F8F8;
+}
+.tab-pane {
+    padding-top: 20px;
+}
+.combination {
+    padding: 5px 0;
+}
+h5 {
+    font-weight: bold;
+}
+.feat-cat {
+    display: none;
+}
+.table-multi td {
+    padding: 20px 8px !important;
+    border-top: 5px solid #dddddd !important;
+    position: relative;
+}
+.table-multi span {
+    position: absolute;
+    top: -3px;
+    left: 3px;
+    color: #ccc;
+}
+.excel {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    overflow: auto;
+    white-space: nowrap;
+}
+.excel table {
+    position: absolute;
+    margin: 0;
+}
+.excel select {
+    min-width:170px;
+}
+.thumb img {
+    width: 150px;
+}
+.none {
+    display: none;
+}
+.prices-rows {
+    width: 150%;
+}
+.admin-logo {
+    padding: 1px;
+    margin-right: 10px;
+}
+.admin-logo img {
+    max-height: 48px;
+}
+.pl-0 {
+    padding-left: 0;
+}
+.item-new {
+    padding-top:25px;
+}
+/*@media (max-width: 1399px) {*/
+    .table-reservation {
+        position: relative;
+    }
+    .table-reservation table {
+        margin-left: 70px;
+    }
+    .table-reservation table td:last-child,
+    .table-reservation table th:last-child{
+        position: absolute;
+        left: 0;
+        width: 70px;
+    }
+    .table-reservation table td:last-child .btn,
+    .table-reservation table th:last-child .btn {
+        padding: 1px 5px;
+        font-size: 12px;
+        line-height: 1.5;
+        border-radius: 3px;
+    }
+/*}*/
+@media (max-width: 991px) {
+    .navbar-nav li {
+        margin: 0;
+    }
+    .navbar-nav > li > a {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .prices-rows {
+        width: 100%;
+    }
+    .prices-rows > div:last-child {
+        margin-top: 20px;
+        padding: 0;
+    }
+    .item-new-reservation {
+        padding-top: 5px;
+    }
+}
+@media (max-width: 768px) {
+    .text-xs-center {
+        text-align: center;
+    }
+    .table-responsive {
+        position: relative;
+    }
+    .table-responsive table {
+        margin-left: 70px;
+    }
+    .table-responsive table td:last-child,
+    .table-responsive table th:last-child{
+        position: absolute;
+        left: 0;
+        width: 70px;
+    }
+    .table-responsive table td:last-child .btn,
+    .table-responsive table th:last-child .btn {
+        padding: 1px 5px;
+        font-size: 12px;
+        line-height: 1.5;
+        border-radius: 3px;
+    }
+
+
+    .prices-rows > div {
+        padding: 0;
+        margin-top: 20px;
+    }
+    .item-new {
+        padding-top: 5px;
+    }
+    .table-calendars table td:last-child,
+    .table-calendars table th:last-child{
+        width: 150px;
+    }
+    .table-calendars table {
+        margin-left: 150px;
+    }
+
+}

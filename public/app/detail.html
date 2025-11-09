@@ -1,0 +1,25 @@
+<div ng-controller="ModuleController as todoList">
+
+    <nav class="navbar">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav" style="float:none">
+                    <li ng-repeat="(link,name) in todoList.menuList">
+                        <a href="#!{{link}}" ng-class="{active: location2 === '{{link}}'}">{{name}}</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h1>{{ todoList.name }}</h1>
+    <input type="text" ng-model="todoApp.search" class="search-query" id="projects_search"
+           placeholder="Search">
+
+    <li  ng-repeat="todo in todoList.items | filter:todoApp.search | orderBy:'name'">
+        <label class="checkbox">
+           {{todo.name}}
+        </label>
+    </li>
+
+</div>

@@ -1,0 +1,561 @@
+.reservation-popup {
+  .modal-dialog {
+    max-width: 850px;
+  }
+
+  .popup {
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px #000;
+  }
+}
+
+.reservation-inline {
+  .popup {
+    border: 1px solid $color-middle-grey;
+    max-width: 850px;
+    margin: 0 auto 30px auto;
+  }
+}
+
+.popup {
+  background-color: $color-white;
+  padding: 20px;
+
+  .popup-col-info {
+    padding-bottom: 70px;
+  }
+
+  .close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: $color-red;
+    opacity: 1;
+
+    svg {
+      width: 25px;
+      height: 40px;
+    }
+  }
+
+  .box {
+    font-size: 20px;
+    color: $color-white;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    padding: 83px 0;
+    line-height: 1.2;
+
+    h5 {
+      font-size: 16px;
+      font-weight: 300;
+      display: block;
+      margin-bottom: 10px;
+      text-transform: initial;
+    }
+
+    small {
+      display: block;
+      font-size: 12px;
+    }
+
+    &:first-child {
+      background-color: $color-dark-grey;
+
+      .fa-laz svg {
+        width: 37px;
+        margin-top: 25px;
+        height: 43px;
+      }
+    }
+
+    &:nth-child(2) {
+      background-color: $color-green;
+
+      .fa-laz svg {
+        width: 35px;
+        margin-top: 25px;
+        height: 47px;
+      }
+    }
+
+    &:nth-child(3) {
+      background-color: $color-red;
+      font-size: 24px;
+      padding: 85px 0;
+
+      .fa-laz svg {
+        width: 30px;
+        margin-top: 0;
+        height: 48px;
+      }
+
+      h5 {
+        margin-bottom: 5px;
+      }
+    }
+
+    p {
+      padding: 0 25px;
+      text-align: center;
+    }
+  }
+
+  h4 {
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+
+    svg {
+      width: 25px;
+      position: relative;
+      top: -5px;
+      margin-right: 5px;
+    }
+  }
+
+  form {
+    font-size: 14px;
+    font-weight: 300;
+
+    .input-label {
+      position: relative;
+      background-color: $color-middle-grey;
+    }
+
+    .form-control:disabled, .form-control[readonly] {
+      background-color: $color-middle-grey;
+    }
+
+    .images-list {
+      background-color: $color-middle-grey;
+      margin-bottom: 10px;
+      text-align: center;
+      margin-top: -10px;
+
+      div {
+        display: inline-block;
+        margin: 5px 10px;
+        cursor: pointer;
+        border: 2px solid $color-middle-grey;
+        padding: 5px;
+
+        span {
+          position: relative;
+          display: block;
+
+          svg {
+            width: 30px;
+            position: absolute;
+            bottom: 3px;
+            right: 3px;
+          }
+        }
+
+        img {
+          width: 200px;
+        }
+
+        &:hover, &.selected {
+          border-color: $color-dark-grey;
+        }
+      }
+    }
+
+    label {
+      font-size: 16px;
+      font-weight: 300;
+      position: absolute;
+      top: 7px;
+      left: 12px;
+      color: $color-dark-grey;
+      z-index: 0;
+
+      small {
+        color: $color-red;
+      }
+    }
+
+    .payments {
+      label {
+        position: unset;
+        cursor: pointer;
+        border: 1px solid $color-middle-grey;
+        width: 100%;
+        padding: 15px 0;
+
+        &:hover, &.checked {
+          border-color: $color-red;
+        }
+      }
+      img {
+        width: 85px;
+      }
+    }
+
+    .select-label label {
+      color: $color-middle-grey;
+
+      small {
+        margin-left: 7px;
+        margin-right: 2px;
+      }
+
+      span {
+        color: $color-dark-grey;
+      }
+    }
+
+    input, textarea, select {
+      border-radius: 0;
+      background-color: transparent;
+      border: 0;
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 300;
+      position: relative;
+    }
+
+    textarea {
+      height: 130px;
+    }
+
+    .rules-error-box {
+      min-height: 55px;
+    }
+
+    .rules-error {
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    .invoice-checkbox {
+      float: right;
+    }
+
+    .input-errors {
+      input, select {
+        border: 1px solid $color-red;
+      }
+
+      div {
+        color: $color-red;
+        margin: -10px 0 10px 0;
+        background: $color-white;
+      }
+
+      &.rules-error {
+        .checkbox {
+          border: 1px solid $color-red;
+        }
+
+        div {
+          padding-left: 35px;
+          margin-top: -5px;
+        }
+      }
+    }
+
+    .input-success {
+      div {
+        color: $color-green;
+        margin: -10px 0 10px 0;
+        background: $color-white;
+      }
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 16px;
+
+      small {
+        color: $color-red;
+        font-weight: bold;
+      }
+    }
+
+
+    .checkbox-label {
+      cursor: pointer;
+    }
+
+    a {
+      color: $color-red;
+    }
+
+    .btn-box {
+      position: absolute;
+      bottom: 5px;
+      width: 100%;
+    }
+
+    .btn {
+      background-color: $color-red;
+      color: $color-white;
+      padding: 13px 0;
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-top: 30px;
+      text-align: center;
+      display: block;
+      width: calc(100% - 15px);
+      margin-top: 0;
+
+      &:hover {
+        background-color: $color-dark-grey;
+      }
+    }
+
+    .btn-discount {
+      width: auto;
+      display: inline-block;
+      position: absolute;
+      margin: 0;
+      top: 0;
+      right: 0;
+      padding: 7px 10px 8px 10px;
+      font-size: 14px;
+      border-radius: 0;
+      bottom: auto;
+    }
+  }
+}
+
+.gift-popup {
+  .box:first-child {
+    height: 360px;
+  }
+
+  form p {
+    margin: 15px 0;
+  }
+}
+
+.reservation-info form {
+  font-size: 16px;
+  font-weight: 400;
+
+  .line {
+    background-color: $color-light-grey;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+
+    span {
+      font-weight: 700;
+      margin-left: 5px;
+    }
+  }
+
+  .textarea, textarea {
+    height: 132px;
+    border: 0;
+    border-radius: 0;
+
+    span {
+      display: block;
+      margin: 0;
+    }
+  }
+
+  .textarea {
+    background-color: $color-light-grey;
+  }
+
+  textarea {
+    margin: 10px 0 25px 0;
+  }
+}
+
+.reservation-cancel {
+  .modal-dialog {
+    max-width: 700px;
+  }
+
+  .popup {
+    padding: 20px 20px 50px 20px;
+    text-align: center;
+  }
+
+  .yes, .no {
+    padding: 13px 0;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 10px auto;
+    text-align: center;
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    border: 2px solid $color-red;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-dark-grey;
+      border-color: $color-dark-grey;
+      color: $color-white;
+    }
+  }
+
+  .yes {
+    background-color: $color-red;
+    color: $color-white;
+    margin-top: 30px;
+  }
+
+  .no {
+    color: $color-red;
+  }
+}
+
+.form-control:focus {
+  border-color: $color-dark-grey;
+  -webkit-box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.25);
+  box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.25);
+}
+
+#customerMenu {
+  margin-top: 80px;
+
+  .box {
+    font-size: 24px;
+    cursor: pointer;
+    padding: 30px 0;
+    background: $color-red;
+
+    &:hover, &:focus, &.current {
+      background: $color-dark-grey;
+    }
+
+    svg {
+      width: 50px;
+      margin-right: 15px;
+      position: relative;
+    }
+
+    span {
+      max-width: 200px;
+      display: inline-block;
+      text-align: left;
+    }
+    p {
+      margin: 0;
+      display: inline-block;
+    }
+    &:nth-child(5) {//firt - reg be
+      padding-bottom: 10px;
+
+      svg {
+        top: -20px;
+      }
+    }
+
+    &:nth-child(3) {//2- login
+      p {
+        margin-left: -70px;
+      }
+    }
+    &:nth-child(1) {//4 - reg
+      p {
+        margin-left: -50px;
+      }
+    }
+  }
+
+  .info {
+    margin-top: 50px;
+  }
+
+  &.opened {
+    margin-top: 0;
+
+    .box {
+      padding: 15px 0;
+    }
+
+    svg, .info {
+      display: none;
+    }
+
+    span {
+      max-width: none;
+      text-align: center;
+    }
+  }
+}
+
+.customerMenu-collapse {
+  .link {
+    display: inline-block;
+    width: calc(50% - 5px);
+    font-size: 16px;
+  }
+
+  form .btn {
+    width: 50%;
+    margin: 10px 0 20px 0;
+    display: inline-block;
+    padding: 10px 0;
+  }
+
+  .input-label-part {
+    width: calc(50% - 7px);
+    display: inline-block;
+    margin-bottom: 10px;
+    height: 40px;
+
+    + .input-errors {
+      margin-bottom: 25px;
+    }
+  }
+
+  .input-label-part2 {
+    margin-right: 10px;
+  }
+}
+
+.btn-red {
+  background: $color-red;
+  border: 0;
+  margin: 15px auto;
+
+  &:hover {
+    background: $color-dark-grey;
+  }
+}
+
+.link {
+  color: $color-dark-grey;
+}
+.showMenu {
+  .popup .box {
+    padding: 53px 0;
+
+    &:nth-child(3) {
+      padding: 55px 0;
+    }
+  }
+}
+.checkbox {
+  background-color: $color-middle-grey;
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin-right: 5px;
+  position: relative;
+  top: 7px;
+  cursor: pointer;
+
+  span {
+    display: none;
+  }
+
+  &.checked span {
+    position: absolute;
+    top: 2px;
+    left: 7px;
+    display: block;
+  }
+}

@@ -1,0 +1,16 @@
+
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Titillium+Web:300,400,600,700&subset=latin-ext');
+
+@import "all.css";
+@import "node_modules/bootstrap/scss/bootstrap";
+@import "node_modules/owl.carousel/dist/assets/owl.carousel";
+@import "public/cms/css/bootstrap-datepicker";
+
+// Customer
+@import "variables";
+@import "common";
+@import "calendar";
+@import "reservation";
+@import "customer";
+@import "responsive";

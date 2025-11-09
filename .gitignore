@@ -1,0 +1,99 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+/.idea
+/.vagrant
+Homestead.json
+Homestead.yaml
+npm-debug.log
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+.env.pipelines
+.env.testing
+.phpunit.result.cache
+auth.json
+
+# Sensitive credential files
+/client*.json
+/token*.json
+/credentials.json
+/public/token*.json
+/public/client*.json
+/oad473.php
+/public/oad473.php
+/public/infoo.php
+
+# Laravel specific
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+!/storage/framework/.gitkeep
+!/storage/framework/cache/.gitkeep
+!/storage/framework/sessions/.gitkeep
+!/storage/framework/views/.gitkeep
+!/storage/logs/.gitkeep
+!/storage/app/.gitkeep
+!/storage/app/public/.gitkeep
+
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# Backup and old directories
+/old/
+/old0907/
+/0416/
+/new0907/
+/neww/
+/_WP/
+/rezervacija/
+/build/
+
+# IDE and editor files
+/.idea
+/.vscode
+/.vs
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Testing
+/.phpunit.result.cache
+/coverage/
+
+# Build files
+/public/hot
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Test files
+/public/test.php
+/index.html
